@@ -70,8 +70,8 @@ export default function Home() {
             </p>
 
             <a 
-              href="/curriculo-Erick-de-Paiva-Desenvolvedor.pdf" 
-              download="curriculo-Erick-de-Paiva-Desenvolvedor.pdf"
+              href="/Currículo-Erick-de-Paiva-Desenvolvedor.pdf" 
+              download="Currículo-Erick-de-Paiva-Desenvolvedor.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.cvButton}
