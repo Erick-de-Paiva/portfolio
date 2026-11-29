@@ -11,9 +11,10 @@ import {
   FaJs,
   FaReact,
   FaPython,
-  FaGitAlt
+  FaNodeJs,
+  FaGitAlt,
 } from "react-icons/fa";
-import { SiTypescript, SiNextdotjs } from "react-icons/si";
+import { SiTypescript, SiNextdotjs, SiTailwindcss } from "react-icons/si";
 
 export default function Home() {
   return (
@@ -103,7 +104,9 @@ export default function Home() {
               <div className={`${styles.techCard} ${styles.ts}`}><SiTypescript size={15} /> TypeScript</div>
               <div className={`${styles.techCard} ${styles.react}`}><FaReact size={16} /> React</div>
               <div className={`${styles.techCard} ${styles.next}`}><SiNextdotjs size={15} /> Next.js</div>
+              <div className={`${styles.techCard} ${styles.tailwind}`}><SiTailwindcss size={15} /> Tailwind CSS</div>
               <div className={`${styles.techCard} ${styles.python}`}><FaPython size={16} /> Python</div>
+              <div className={`${styles.techCard} ${styles.node}`}><FaNodeJs size={16} /> Node.js</div>
               <div className={`${styles.techCard} ${styles.git}`}><FaGitAlt size={16} /> Git</div>
               <div className={`${styles.techCard} ${styles.github}`}><FaGithub size={16} /> GitHub</div>
             </div>
