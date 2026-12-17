@@ -2,6 +2,15 @@ import CertificadoCard from '@/components/Certificado/CertificadoCard';
 
 const meusCertificados = [
   {
+    title: 'Base fundamental - Redes',
+    issuer: 'SecDay',
+    date: 'Dez 2026',
+    hours: '4h',
+    technologies: ['Redes', 'OSI/TCP-IP', 'SSH', 'DNS', 'DHCP', 'HTTP (Apache)', 'SMB', 'Troubleshooting'],
+    credentialUrl: 'https://academy.secday.com.br/verificar/1K46FonmqB/', 
+    imageUrl: '/img/certificados/certificado-secday-redes.png',
+  },
+  {
     title: 'Next.js e React - Curso Completo',
     issuer: 'Udemy (Cod3r Cursos)',
     date: 'Out 2026',
