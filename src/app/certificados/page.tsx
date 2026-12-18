@@ -2,6 +2,15 @@ import CertificadoCard from '@/components/Certificado/CertificadoCard';
 
 const meusCertificados = [
   {
+    title: 'Intensivão de Power BI',
+    issuer: 'Hashtag Treinamentos',
+    date: 'Dez 2026',
+    hours: '8h',
+    technologies: ['Power BI', 'Análise de Dados', 'Dashboards', 'Visualização de Dados'],
+    credentialUrl: '',
+    imageUrl: '/img/certificados/certificado-hashtag-powerbi.png',
+  },
+  {
     title: 'Base fundamental - Redes',
     issuer: 'SecDay',
     date: 'Dez 2026',
